@@ -1,0 +1,4 @@
+# Test synonyms
+
+heirat, ehe
+pass => reisepass

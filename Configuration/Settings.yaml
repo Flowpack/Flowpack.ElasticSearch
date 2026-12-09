@@ -8,6 +8,13 @@ Flowpack:
           scheme: 'http'
           username: ''
           password: ''
+    # Synonym sets managed with the Elasticsearch synonyms API (8.10 and later), see Documentation/Synonyms.rst
+    # synonymSets:
+    #   default:                  # client name
+    #     my-synonyms:            # ID of the synonym set
+    #       file: 'resource://Vendor.Package/Private/Synonyms/synonyms.txt'
+    #       # or: rules: ['car, automobile', 'i-pod, i pod => ipod']
+    synonymSets: { }
     realtimeIndexing:
       enabled: true
       client: default

@@ -17,3 +17,4 @@ More documentation:
 - [General Documentation](Documentation/Index.rst)
 - [How to index your own model ?](Documentation/Indexer.rst)
 - [Add custom Transformer](Documentation/Indexer.rst)
+- [Synonym sets with the synonyms API](Documentation/Synonyms.rst)
